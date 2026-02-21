@@ -1,0 +1,12 @@
+data/
+*.pth
+
+# PyCharm 专属配置文件和 Python 缓存
+.idea/
+__pycache__/
+*.pyc
+
+# 拦截日志和其他无关文件
+.visdom/
+*.log
+.DS_Store
